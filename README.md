@@ -22,6 +22,12 @@ npm test
 npm run test:headed
 ```
 
+操作を1秒ずつ遅らせ、動きを確認する場合:
+
+```bash
+npm run test:demo
+```
+
 ## 環境変数
 
 対象URLやアカウントを差し替える場合に指定します。

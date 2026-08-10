@@ -11,6 +11,9 @@ export default defineConfig({
     : [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL: process.env.BASE_URL ?? 'https://hotel-example-site.takeyaqa.dev/ja/',
+    launchOptions: {
+      slowMo: Number(process.env.SLOW_MO ?? 0)
+    },
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
     video: 'retain-on-failure'
